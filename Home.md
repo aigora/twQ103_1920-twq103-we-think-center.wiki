@@ -14,8 +14,8 @@ Acabamos de recorrer el Registro del usuario, tras registrarse, se encuentra con
 
 * Si selecciona la opción 2, se efectúa el pago de la entrada donde le aparecerá el precio de la entrada en función del nombre del evento que ha introducido. El programa lo leerá a través de la librería string.h que comprobará evento a evento si coincide el nombre introducido con un evento existente, si no encuentra dicho evento solicitará el nombre del evento teniendo la posibilidad de volver a ver el calendario de nuevo o salir del sistema. Una vez coincida el nombre, se imprimirá en pantalla el precio de la entrada.
 
-> 1.  El cliente puede disponer de un código de descuento donde se rebajará el precio de la entrada un 15%, según: si el cliente dispone de un carnet joven, si dispone de un carnet universitario o introduciendo un código de descuento creado en un fichero "DESCUENTOS.txt" que mediante la librería string.h comprobaremos si es o no válido. Para los casos del carnet se solicitará a la entrada del evento el carnet para verificar.
+           1.  El cliente puede disponer de un código de descuento donde se rebajará el precio de la entrada un 15%, según: si el cliente dispone de un carnet joven, si dispone de un carnet universitario o introduciendo un código de descuento creado en un fichero "DESCUENTOS.txt" que mediante la librería string.h comprobaremos si es o no válido. Para los casos del carnet se solicitará a la entrada del evento el carnet para verificar.
 
-> 2.  El cliente no dispone de código de descuento y se dispone a efectuar el pago de la entrada.
+           2.  El cliente no dispone de código de descuento y se dispone a efectuar el pago de la entrada.
 
 El programa se cierra con un mensaje de "Vuelva pronto".
